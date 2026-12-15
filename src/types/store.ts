@@ -20,6 +20,7 @@ export type ToppingStyle =
 export type StandMaterial = 'marble' | 'walnut' | 'brass';
 
 export interface Cake3DConfig {
+  specialtyModel?: 'panda-oreo';
   flavor: CakeFlavorId;
   tiers: 1 | 2 | 3;
   finish: FrostingFinish;
